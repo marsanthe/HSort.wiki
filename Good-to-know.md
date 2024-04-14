@@ -29,4 +29,4 @@ H-Manga are mostly single-chapter stories, analog to a One-Shot Comic release.<b
 That is why grouping H-Manga by <strong>Series</strong> would do little to structure a set of H-Manga.<br>
 </p>
 
-Therefore I decided to do the following conversion [Conversion Table](#conversion-tables-h-manga-on-kavita)
+Therefore I decided to do the following conversion [Conversion Table](https://github.com/marsanthe/HSort/wiki/Good-to-know#conversion-tables-h-manga-on-kavita)
