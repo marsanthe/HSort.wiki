@@ -1,7 +1,7 @@
 ### Step 1: Set-up
 <p>
 
-1. Save the HSort folder anywhere
+1. Download HSort
 2. Open the HSort folder
 3. Inside the folder: [Shift] + [Right Click] -> Select "Open PowerShell window here"
 4. Type in .\HSort and hit enter.
