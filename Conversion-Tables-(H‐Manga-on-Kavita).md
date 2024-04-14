@@ -1,4 +1,4 @@
-Read [good-to-know](#good-to-know) for the rationale behind this.
+Read [Good-To-Know](https://github.com/marsanthe/HSort/wiki/Good-to-know) for the rationale behind this.
 
 ### For Generic H-Manga (Grouped by Artist)
 
