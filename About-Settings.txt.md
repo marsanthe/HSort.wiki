@@ -1,3 +1,8 @@
+## SafeCopy
+<p>
+Set to **True** by default.
+The script calculates the FileHash/FolderSize before and after copying to detect copy errors.
+</p>
 
 ## Library Name
 <p>
