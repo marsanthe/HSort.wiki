@@ -1,7 +1,8 @@
 ## SafeCopy
 <p>
-Set to True by default.
-The script calculates the FileHash/FolderSize before and after copying to detect copy errors.
+Set to True by default.<br>
+The script calculates the FileHash/FolderSize of each object before and after copying to detect copy errors.<br>
+If a copy error occurs, it is logged in YourLibraryFolder\Logs\SkippedObjects.txt
 </p>
 
 ## Library Name
