@@ -40,7 +40,7 @@ onii<br>
 onii-chan<br>
 
 will tag any Manga that contains at least one of the tags of the Tag-Group [Sister] with the tag "Sister".<br>
-Currently HSort only supports single-word tags, so the adding "big sister" will not result in a match, even
+Currently HSort only supports single-word tags, so the adding "big sister" will not result in a match,<br> even
 if the title contains the phrase "big sister".<br>
 It is okey for Tag-Groups to overlap.
 </p>
