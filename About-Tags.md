@@ -10,19 +10,25 @@ This allows us to filter our library by these tags.
 
 ## Creating a Tag-List
 <p>
-HSort has a short list of inbuild tags (Manga,Doujinshi,Anthology,Date,Decensored...).<br>
+HSort has a short list of inbuild tags (Manga, Doujinshi, Anthology, Date, Decensored...)<br>
 If you want HSort to parse the title of your Manga for custom tags, you'll need to edit
 Tags.txt in your library-folder.<br>
 </p>
 
 <p>
-The Tags.txt file consists of Tag-Groups like [Sister] and corresponding Tags, like "Onee".
-Each Tag-Group can have any number of corresponding tags.<br>
-<strong> Tags are always lowercase. </strong>
+The Tags.txt file consists of Tag-Groups like [Sister] and corresponding Tags, like "Onee". <br> Each Tag-Group can have any number of corresponding tags.
 </p>
 
+### Note
+0. Do not delete the [Meta]-Group from Tags.txt!
+1. Tags are always lowercase.
+2. Tag-Groups are allowed to overlap.
+3. Tags.txt has to end with any number of "%%%%"
+
+### Example
+
 <p>
-For example:<br>
+Adding the following to Tags.txt<br>
 
 [Sister]<br>
 sister<br>
@@ -39,8 +45,10 @@ brother<br>
 onii<br>
 onii-chan<br>
 
-will tag any Manga that contains at least one of the tags of the Tag-Group [Sister] with the tag "Sister".<br>
+-will tag any Manga that contains at least one of the tags of the Tag-Group [Sister] with the tag "Sister".<br>
+</p>
+
+<p>
 Currently HSort only supports single-word tags, so the adding "big sister" will not result in a match,<br> even
-if the title contains the phrase "big sister".<br>
-It is okay for Tag-Groups to overlap.
+if the title contains the phrase "big sister".
 </p>
