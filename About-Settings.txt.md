@@ -1,3 +1,11 @@
+## Settings.txt
+
+![SettingsTxt](https://github.com/marsanthe/HSort/blob/main/Images/SettingsTXTScreenshot.jpg)
+
+## Location of Settings.txt
+
+    Drive:\Users\YourUserName\AppData\Roaming\HSort\Settings.txt
+
 ## SafeCopy
 <p>
 Set to True by default.<br>
