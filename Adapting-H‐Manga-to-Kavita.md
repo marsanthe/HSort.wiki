@@ -1,7 +1,10 @@
+### This is all my opinion/my idea how things work
+
 <p>
 Kavita is primarily geard towards readers of western comic-books and "normal" Manga.
 To create a comfortable reading experience for H-Manga, some changes had to be made to how Kavita interprets certain tags in a ComicInfo-file.
 </p>
+
 <p>
 Kavita 0.7x creates <strong>Collections</strong> based on the [Series Group] tag in a ComicInfo file.<br>
 Let's assume we have a properly set-up folder containing Batman-Comics and each has a properly configured ComicInfo file. 
