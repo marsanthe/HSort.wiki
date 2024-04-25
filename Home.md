@@ -1,6 +1,6 @@
 <p>
 
-![HSortLogo](https://github.com/marsanthe/HSort/blob/main/Images/HSortLogo.png)
+![WelcomeToHSort](https://github.com/marsanthe/HSort/blob/main/Images/WelcomeToHsort.jpg)
 
 </p>
 
