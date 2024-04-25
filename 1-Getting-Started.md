@@ -19,6 +19,30 @@
 
 </p>
 
+### Step 3: In Kavita (optional)
+
+<p> 
+1. Open your Library-folder
+2. This contains antoher folder of the same name. This is the folder to select in Kavita.
+</p>
+
+<p>
+It takes Kavita usually three scans to display all Items and Covers correctly.
+So after the initial scan, do another <strong> two forced scans </strong> from here:
+</p>
+
+#### Doing a forced scan
+
+![ForcedScan1](https://github.com/marsanthe/HSort/blob/main/Images/ForcedScan%201.jpg)
+
+
+
+![ForcedScan2](https://github.com/marsanthe/HSort/blob/main/Images/ForcedScan%202.jpg)
+
+
+
+![ForcedScan3](https://github.com/marsanthe/HSort/blob/main/Images/ForcedScan%203.jpg)
+
 
 ## Modes of Operation
 
